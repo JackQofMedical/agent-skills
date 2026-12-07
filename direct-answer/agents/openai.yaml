@@ -1,0 +1,6 @@
+interface:
+  display_name: "直答"
+  short_description: "只用当前上下文与已有知识直接回答，不检索、不读文件、不派子 agent，用于确认问题会怎么处理"
+  default_prompt: "使用 $direct-answer 直接用当前上下文和已有知识告诉我：我的问题会怎么处理。不要调用工具调查。"
+policy:
+  allow_implicit_invocation: false

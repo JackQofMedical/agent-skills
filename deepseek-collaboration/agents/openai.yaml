@@ -1,0 +1,6 @@
+interface:
+  display_name: "DeepSeek协作"
+  short_description: "当前会话主控，DeepSeek-V4.1-Flash xhigh 分类限额、恢复与证据验收"
+  default_prompt: "使用 $deepseek-collaboration，沿用当前会话的主模型和推理设置，按技能的分类及总并发上限委派 ccs-agent2api/deepseek-v4.1-flash（xhigh），通过检查点持续推进并核验实际成果后交付。"
+policy:
+  allow_implicit_invocation: true

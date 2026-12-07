@@ -1,0 +1,6 @@
+interface:
+  display_name: "teaching-exerfig2text"
+  short_description: "将题目截图、扫描图或照片忠实转写为可编辑的结构化题面，保留难度标记与插图，默认解析与题目分离"
+  default_prompt: "使用 $teaching-exerfig2text 将图片中的题干、选项、公式、表格和示意图忠实转写为适合粘贴或插入 Word 的结构化内容，保留难度等级/系数并按出现顺序连续编号，不求解、不改写题意。"
+policy:
+  allow_implicit_invocation: false

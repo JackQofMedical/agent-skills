@@ -1,0 +1,6 @@
+interface:
+  display_name: "teaching-lectures"
+  short_description: "将教材、笔记、讲稿、题图等材料按用户意图忠实转写或整理为可编辑 Word 讲义，来源保密并导出同名 PDF"
+  default_prompt: "使用 $teaching-lectures 将课程材料按用户意图（保真转写或结构化讲义）整理为可讲、可学、可打印、可继续编辑的 Word 讲义，来源信息仅内部核对，并导出同目录同名 PDF。"
+policy:
+  allow_implicit_invocation: false

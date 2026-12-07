@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF 题目转 Word"
+  short_description: "将 PDF 试题忠实转换为可编辑 Word 与同名 PDF"
+  default_prompt: "使用 $teaching-pdf2text 将这份 PDF 中的题目忠实转换为可编辑 Word，并同步导出同名 PDF。"

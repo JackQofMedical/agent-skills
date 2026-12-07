@@ -1,0 +1,6 @@
+interface:
+  display_name: "teaching-hardtest"
+  short_description: "筛选非套公式高考题并生成独立答案解析"
+  default_prompt: "使用 $teaching-hardtest 为指定学科和专题检索高考价值题目，核验来源，并生成独立答案与解析。"
+policy:
+  allow_implicit_invocation: false
